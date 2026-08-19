@@ -1,0 +1,9 @@
+Python Programming - Week 2 Assignment
+
+Python is a powerful and easy-to-learn programming language.
+It is widely used in web development, data science, artificial intelligence, and automation.
+
+In this assignment, I am learning about file handling.
+The Word Counter program reads this text file and counts the number of words, lines, and characters.
+
+Practicing these concepts helps improve my Python programming skills.
