@@ -1,0 +1,24 @@
+## Week 3 – Object-Oriented Programming (OOP) + Python Libraries
+
+Week 3 focused on Object-Oriented Programming (OOP) and Python Libraries. I learned about classes, objects, constructors,
+inheritance, polymorphism, and exception handling. I also explored Python libraries such as `math`, `random`, and `datetime`.
+
+### Assignments
+Bank Account Class** – Implemented deposit, withdraw, and display balance methods.
+Library Management System** – Implemented adding, removing, issuing, and returning books using OOP.
+Calculator Class** – Built a calculator with exception handling for invalid input and division by zero.
+
+### Mini Project – Billing System
+Developed an OOP-based Billing System using:
+Product Class** – Stores product name, price, and quantity.
+Bill Class** – Calculates subtotal, tax, and final total.
+Displays the final bill in a tabular format.
+
+### Skills Gained
+- Classes and Objects
+- Constructors
+- Inheritance and Polymorphism
+- Exception Handling
+- Python Standard Libraries
+- Real-world Class Design
+- Object Interaction
